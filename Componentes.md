@@ -124,3 +124,8 @@ El propósito fundamental del BIOS es iniciar, y probar el hardware del sistema 
 - Tipos de conectores
 - Cómo actualizar la BIOS
 - Cómo actualizar los controladores
+
+## Recomendaciones de seguridad
+- **Cuida el zócalo de la CPU:** Evita que caiga polvo o piezas en los pines o contactos del zócalo y no lo dejes descubierto sin tapa o procesador.
+- **No fuerces las piezas:** Alinea bien conectores y ranuras; al instalar disipadores, aprieta los tornillos en cruz o de forma equilibrada para repartir la presión.
+- **No abras fuentes de alimentación:** Evita manipular el interior de fuentes de alimentación o equipos con condensadores/componentes de alta tensión.
